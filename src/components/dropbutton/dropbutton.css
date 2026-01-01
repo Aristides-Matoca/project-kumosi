@@ -1,0 +1,92 @@
+.dropdown-toggle {
+    width: 93%;
+    height: 50px;
+    flex-shrink: 0;
+    border-radius: 25px;
+    background-color: white;
+    color: black;
+    border: 1px solid rgba(0, 0, 0, 0.5);
+}
+
+.img-dropbutton {
+    width: 78%;
+    transform: translate(-20%, -10.5%);
+}
+
+.link-drop-itens {
+    padding-left: 15%;
+    margin-bottom: 2%;
+    color: rgba(72, 72, 72, 0.8);
+}
+
+.link-drop-itens:hover {
+    color: black;
+}
+
+
+@media only screen and (min-width: 1729px) and (max-width: 1920px) {
+    .dropdown-toggle {
+        width: 70%;
+        height: 60px;
+        border-radius: 30px;
+    }
+
+    .img-dropbutton {
+        width: 69%;
+        transform: translate(-27%, -8%);
+    }
+}
+
+
+@media only screen and (min-width: 1550px) and (max-width: 1728px) {
+    .dropdown-toggle {
+        width: 80%;
+        height: 55px;
+        border-radius: 30px;
+    }
+    
+    .img-dropbutton {
+        width: 68%;
+        transform: translate(-26%, -9%);
+    }
+
+    .link-drop-itens {
+        font-size: 17px;
+    }
+}
+
+
+@media only screen and (min-width: 1281px) and (max-width: 1440px) {
+    .dropdown-toggle {
+        width: 96%;
+    }
+
+    .img-dropbutton {
+        width: 90%;
+    }
+}
+
+
+@media only screen and (min-width: 768px) and (max-width: 1024px) {
+    .dropdown-toggle {
+        width: 96%;
+        height: 50px;
+    }
+    
+    .img-dropbutton {
+        width: 80%;
+        transform: translate(-20%, -10.5%);
+    }
+}
+
+@media only screen and (max-width: 767px) {
+    .dropdown-toggle {
+        width: 23%;
+        height: 50px;
+    }
+    
+    .img-dropbutton {
+        width: 78%;
+        transform: translate(-20%, -10.5%);
+    }
+}

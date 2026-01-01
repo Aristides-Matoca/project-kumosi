@@ -1,0 +1,292 @@
+.home {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+}
+
+.home nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 12%;
+    width: 100%;
+    background-color: white;
+    z-index: 1000;
+    padding: 0 2% 0 2%;
+    transition: box-shadow 0.1s ease-in-out;
+}
+
+.home nav.scrolled {
+    box-shadow: 0px 2px 15px rgba(0, 0, 0, 0.1);
+}
+
+.headerHome {
+    margin-top: 5%;
+    width: auto;
+    background-color: white;
+}
+
+.carroHome {
+    width: auto;
+}
+
+.search-home {
+    transform: translate(-15%, 250%);
+}
+
+.bodyHome {
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 22.3%;
+}
+
+
+
+@media only screen and (min-width: 1729px) and (max-width: 1920px) {
+    .headerHome {
+        margin-top: 6%;
+    }
+
+    .bodyHome {
+        margin-top: 29%;
+        border: 1px solid red;
+    }
+}
+
+
+@media only screen and (min-width: 1550px) and (max-width: 1728px) {
+    .headerHome {
+        margin-top: 6.5%;
+    }
+
+    .bodyHome {
+        margin-top: 37.5%;
+    }
+
+    .search-home {
+        transform: translate(-16.5%, 400%);
+    }
+}
+
+.section0-services {
+    width: auto;
+}
+
+.section1-home {
+    margin: auto;
+    padding: 3% 2% 5% 2%;
+    width: 90%;
+    box-shadow: 0px 2px 15px rgba(0, 0, 0, 0.1);
+    margin-top: 4%;
+    margin-bottom: 4%;
+}
+
+.div1-section1 {
+    width: auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.div1-section1 p {
+    font-size: 27px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.div1-section1 a {
+    font-size: 19px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: rgba(77, 126, 61, 1);
+}
+
+.div1-section1 a:hover {
+    text-decoration: underline;
+    color: rgba(77, 126, 61, 1);
+}
+
+.div2-section1 {
+    width: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 1%;
+}
+
+.div2-section1 section {
+    display: flex;
+    justify-content: space-between;
+    padding: 2%;
+    border: 1px solid rgba(221, 220, 220, 0.4);
+    border-radius: 1%;
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1024px) {
+    .home nav {
+        padding-top: 2%;
+    }
+
+    .search-home {
+        transform: translate(-6%, -200%);
+    }
+
+    .div2-section1 {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2%;
+    }
+}
+
+@media only screen and (max-width: 767px) {
+    .home nav {
+        padding: 0;
+    }
+
+    .search-home {
+        transform: translate(-8%, -400%);
+    }
+
+    .bodyHome {
+        margin-top: 0%;
+    }
+
+    .div2-section1 {
+        flex-direction: column;
+    }
+
+    .div2-section1 section {
+        margin-bottom: 5%;
+    }
+}
+
+.div2-section1 section:hover {
+    cursor: pointer;
+    border: 1px solid rgba(77, 126, 61, 0.4);
+    box-shadow: 0px 2px 15px rgba(0, 0, 0, 0.2);
+    transition: all 1.5s;
+}
+
+.div2-section1 section div {
+    width: 40%;
+    padding-top: 35%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease-out;
+}
+
+.div2-section1 section:hover div {
+    transform: scale(0.9);
+}
+
+.div2-section1 section div img {
+    max-width: 100%;
+    max-height: 100%;
+    position: absolute;
+    margin: auto;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.div2-section1 section span {
+    width: 55%;
+    text-align: left;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+@media only screen and (min-width: 1550px) and (max-width: 1728px) {
+    .headerHome {
+        margin-top: 6.5%;
+    }
+
+    .bodyHome {
+        margin-top: 37.5%;
+    }
+
+    .search-home {
+        transform: translate(-16.5%, 400%);
+    }
+
+    .div2-section1 section span {
+        font-size: 15px;
+    }
+}
+
+
+@media only screen and (min-width: 1281px) and (max-width: 1440px) {
+    .headerHome {
+        margin-top: 7%;
+    }
+
+    .search-home {
+        transform: translate(-16%, 250%);
+    }
+    
+    .bodyHome {
+        margin-top: 27.5%;
+    }
+
+    .div2-section1 section span {
+        font-size: 12.2px;
+    }
+}
+
+
+@media only screen and (min-width: 1025px) and (max-width: 1280px) {
+    .headerHome {
+        margin-top: 7%;
+        padding: 1%;
+    }
+
+    .search-home {
+        transform: translate(-8%, 170%);
+    }
+
+    .div2-section1 {
+        gap: 1%;
+    }
+
+    .bodyHome {
+        padding-top: 1.5%;
+    }
+
+    .div2-section1 section {
+        padding: 0;
+        padding-right: 0.5%;
+        margin-bottom: -3%;
+    }
+
+
+    .div2-section1 section div img {
+        max-width: 85%;
+        max-height: 85%;
+    }
+
+    .div2-section1 section span {
+        width: 57%;
+        font-size: 12.2px;
+    }
+
+}
+
+.section2-services2 {
+    width: auto;
+}
+
+.home footer {
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.section2-footer {
+    width: auto;
+}

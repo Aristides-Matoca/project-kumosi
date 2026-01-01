@@ -1,0 +1,310 @@
+/*CSS para o componente UserAccount*/
+.div0-useraccount {
+    display: flex;
+    justify-content: space-between;
+}
+
+.aside1-useraccount {
+    width: 25%;
+    padding: 0 0.7% 0 6%;
+}
+
+.aside1-useraccount div {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    padding: 5% 5% 10% 5%;
+    border-radius: 8px;
+    background: #EFF0F2;
+}
+
+.aside1-useraccount div header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 7% 0;
+}
+
+.img-area {
+    border: none;
+    width: 150px;
+    height: 150px;
+    border-radius: 0;
+    cursor: pointer;
+    background: #EFF0F2;
+    margin: -6% 0 -15% 17%;
+}
+
+.aside1-useraccount div header img {
+    width: 115%;
+    transform: translateX(-7%);
+    border-radius: 100%;
+}
+
+.aside1-useraccount div header h5 {
+    color: #484848;
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 5%;
+    cursor: pointer;
+}
+
+.aside1-useraccount div header h5:hover {
+    text-decoration: underline;
+}
+
+.aside1-useraccount div h4 {
+    font-family: Montserrat;
+    font-size: 22px;
+    font-weight: 700;
+    margin-top: 3%;
+}
+
+.aside1-useraccount div section {
+    display: flex;
+    align-items: baseline;
+    margin-bottom: -0.5%;
+}
+
+.verified-user {
+    margin-right: 2%;
+    transform: translateY(18%);
+}
+
+.aside2-useraccount {
+    width: 75%;
+    display: flex;
+    flex-direction: column;
+    padding-left: 3%;
+}
+
+.section1-useraccount {
+    text-align: left;
+    width: 80%;
+    border-bottom: 1px solid #c9cacc;
+}
+
+.section1-useraccount button {
+    margin: 1% 0 2% 0;
+    border: 1px solid #232323;
+    background-color: white;
+    color: rgba(35, 35, 35, 1);
+}
+
+.star-user {
+    margin: -0.5% 1% 0 0;
+}
+
+.aside2-useraccount h5 {
+    text-align: left;
+    color: black;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.section1-reservas {
+    margin-top: 1%;
+    padding-left: -10%;
+    width: 80%;
+}
+
+.aside1-reservas {
+    display: flex;
+    align-items: center;
+    gap: 3%;
+    border-bottom: 1px solid rgb(221, 222, 223);
+}
+
+.aside1-reservas div.div1-reservas {
+    font-weight: 600;
+    border-bottom: 3px solid black;
+}
+
+.aside1-reservas div:hover {
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.aside2-reservas {
+    margin-top: 2%;
+}
+
+.aside2-reservas div {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1%;
+}
+
+.box-reservas {
+    width: 90px;
+    height: 80px;
+    border-radius: 6px;
+}
+
+.box-reservas img {
+    width: 100%;
+    height: 100%;
+    border-radius: 6px;
+}
+
+.aside2-reservas div span {
+    width: 50%;
+    text-align: left;
+    margin: 0.5% 0 0 -13%;
+}
+
+.aside2-reservas div span.ajustar-span {
+    margin-right: 37.25%;
+}
+
+.aside2-reservas div span p {
+    font-size: 12px;
+    margin-bottom: 0.5%;
+}
+
+.aside2-reservas div span div {
+    display: flex;
+    justify-content: space-between;
+    gap: 4%;
+}
+
+.aside2-reservas div button {
+    width: 190px;
+    height: 50px;
+    border-radius: 25px;
+    background: #9A9A9A;
+    margin-top: 1%;
+}
+
+.aside2-reservas h4 {
+    margin-top: 2%;
+    color: #E0E2E6;
+}
+
+
+/*CSS para o componente editar perfil*/
+.div0-perfil {
+    display: flex;
+    text-align: left;
+    margin-left: 6%;
+    flex-direction: column;
+}
+
+.aside1-perfil h6 {
+    font-size: 20px;
+    text-align: left;
+    margin-bottom: 2%;
+}
+
+.aside2-perfil {
+    width: 80%;
+    padding: 2%;
+    text-align: left;
+    margin-bottom: 2%;
+    box-shadow: 0px 2px 15px rgba(0, 0, 0, 0.1);
+}
+
+.aside2-perfil section div {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 3%;
+}
+
+.aside2-perfil section div span {
+    display: flex;
+    justify-content: center;
+    cursor: pointer;
+    margin: -0.79% -25% 0 0;
+    padding: 0.6%;
+    width: 110px;
+    height: 44px;
+}
+
+.aside2-perfil section div span:hover {
+    border: 2px solid #9A9A9A;
+    border-radius: 28px;
+}
+
+.aside2-perfil section div button {
+    border-radius: 28px;
+    background: #9A9A9A;
+    transform: translateY(-20%);
+}
+
+
+@media only screen and (min-width: 1550px) and (max-width: 1728px) {
+    .img-area {
+        margin: -6% 0 -15% 20%;
+    }
+
+    .section2-useraccount section figure {
+        font-size: 30px;
+        transform: translateX(520%);
+    }
+
+    .section2-useraccount section div {
+        height: 250px;
+    }
+    
+    .section2-useraccount section div img {
+        width: 100%;
+    }
+
+    .aside2-perfil section div span {
+        margin: -0.8% -18% 0 0;
+    }
+}
+
+
+@media only screen and (min-width: 1281px) and (max-width: 1440px) {
+    .img-area {
+        margin: -6% 0 -15% 14%;
+    }
+
+    .section2-useraccount section {
+        padding: 1% 2.5%;
+    }
+    
+    .section2-useraccount section figure {
+        transform: translateX(470%);
+    }
+
+    .section2-useraccount section div img {
+        width: 100%;
+    }
+
+    .aside2-reserva div span {
+        margin-left: -18%;
+    }
+
+    .aside2-perfil section div span {
+        margin: -1% -4% 0 0;
+    }
+}
+
+
+@media only screen and (min-width: 1025px) and (max-width: 1280px) {  
+    .img-area {
+        margin: -6% 0 -15% 10%;
+    }
+
+    .section2-useraccount section {
+        padding: 0% 2.5%;
+    }
+
+    .section2-useraccount section figure {
+        transform: translate(410%, 15%);
+    }
+
+    .aside2-reserva div span {
+        margin: 0.1% 0 0 -18%;
+    }
+
+    .aside2-perfil section div p {
+        font-size: 14px;
+    }
+
+    .aside2-perfil section div span {
+        margin: -1% -4% 0 0;
+    }
+}

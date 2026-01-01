@@ -1,0 +1,267 @@
+.div0-ReserveSpace {
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+}
+
+.div0-ReserveSpace nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 12%;
+    width: 100%;
+    background-color: white;
+    z-index: 1000;
+    padding: 0 2% 0 2%;
+    transition: box-shadow 0.1s ease-in-out;
+}
+
+.div0-ReserveSpace nav.scrolled {
+    box-shadow: 0px 2px 15px rgba(0, 0, 0, 0.1);
+}
+
+.div0-ReserveSpace main {
+    display: flex;
+    margin-top: 6%;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    background-color: white;
+}
+
+.div0-ReserveSpace main section {
+    width: 90%;
+    display: flex;
+    margin-top: 2%;
+    font-family: Inter;
+    justify-content: space-between;
+}
+
+.image-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr; /* 3 colunas iguais */
+    grid-auto-rows: minmax(100px, auto); /* Altura das linhas */
+    gap: 8px;
+    border-radius: 8px;
+    flex-grow: 1;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.large-image {
+    height: 500px;
+    grid-column: 1; /* A imagem grande ocupa a terceira coluna */
+    grid-row: 1 / span 2;/* A imagem grande ocupa da primeira até a segunda linha */
+}
+
+.small-image {
+    /* As imagens pequenas ocupam 1 espaço de coluna e linha cada uma */
+    width: 100%;
+    height: 246px;
+}
+
+.fovorite-reserve {
+    width: 40px;
+    height: 40px;
+    z-index: 100;
+    color: red;
+    padding: 10px;
+    display: flex;
+    margin-top: 5%;
+    cursor: pointer;
+    position: absolute;
+    align-items: center;
+    border-radius: 1000px;
+    justify-content: center;
+    transform: translate(3300%, -170%);
+    background: rgba(18, 20, 32, 0.75);
+}
+
+.btn-seeImage {
+    height: 30px;
+    display: flex;
+    color: black;
+    border-radius: 6px;
+    position: absolute;
+    align-items: center;
+    border: 1px solid grey;
+    background-color: rgb(255, 255, 255, 0.7);
+    transform: translate(785%, 1500%);
+}
+
+.btn-seeImage:hover {
+    background-color: rgb(255, 255, 255, 1);
+}
+
+.btn-seeImage.disable {
+    visibility: hidden;
+}
+
+.aside1-reserve {
+    width: 50%;
+    text-align: left;
+    padding: 1.5% 0 0 0.5%;
+    border-top: 1px solid #E5E7EB;
+}
+
+.aside1-reserve div {
+    display: flex;
+    flex-direction: column;
+}
+
+.aside1-reserve div img {
+    border-radius: 8px;
+    margin-bottom: 1%;
+    width: 260px;
+    height: 190px;
+    cursor: pointer;
+}
+
+.aside2-reserve {
+    width: 50%;
+    text-align: left;
+    padding: 1.5% 0 0 2%;
+    border-top: 1px solid #E5E7EB;
+}
+
+.aside2-reserve h4,
+.aside1-reserve h4 {
+    margin-bottom: 3%;
+    font-weight: 600;
+}
+
+.aside2-reserve div {
+    display: grid;
+    font-size: 18px;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.aside3-reserve {
+    width: 70%;
+}
+
+.aside4-reserve {
+    width: 30%;
+    padding: 1.5%;
+    margin-right: 5%;
+    margin-bottom: 2%;
+    border-radius: 8px;
+    border: 1px solid var(--gray-200, #E5E7EB);
+    box-shadow: 0px 10px 10px 0px rgba(31, 41, 55, 0.04), 0px 20px 25px 0px rgba(31, 41, 55, 0.10);
+}
+
+.div-titulo-reserve {
+    display: flex;
+    margin-bottom: 4%;
+    justify-content: space-between;
+}
+
+.div-titulo-reserve p {
+    font-size: 20px;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.div-line-reserve {
+    display: flex;
+    justify-content: space-between;
+}
+
+.div-line-reserve hr {
+    width: 29%;
+}
+
+.div-line-reserve p {
+    font-size: 18px;
+}
+
+.div-valores {
+    display: flex;
+    font-size: 15px;
+    font-weight: 600;
+    justify-content: space-between;
+}
+
+.div-valores.div-total {
+    font-size: 17px;
+    padding-top: 4%;
+    border-top: 1px solid #E5E7EB;
+}
+
+.aside4-reserve button {
+    width: 100%;
+    margin-top: 3%;
+    font-size: 17px;
+    border-radius: 8px;
+    background: #4D7E3D;
+}
+
+.section4-reserva,.section5-reserva,.section6-reserva,.section7-reserva {
+    width: 90%;
+    display: flex;
+    padding-top: 1%;
+    text-align: left;
+    flex-direction: column;
+    border-top: 1px solid #E5E7EB;
+}
+
+.reserva-mapa {
+    margin: 0.5% 0;
+    flex-grow: 1;
+    height: 570px;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.section6-reserva div {
+    width: 30%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.aside5-reserva {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+}
+
+.aside5-reserva img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+}
+
+.aside6-reserva {
+    width: 84%;
+    padding-top: 1%;
+}
+
+.aside6-reserva p {
+    margin-top: -3%;
+}
+
+.p0-reserva {
+    width: 40%;
+}
+
+.section6-reserva button {
+    width: 13%;
+    color: black;
+    margin-bottom: 1%;
+    background-color: white;
+    border: 1px solid black;
+}
+
+.section7-reserva aside {
+    width: 80%;
+    display: flex;
+    font-size: 17px;
+    padding-top: 1%;
+    margin-bottom: 4%;
+    justify-content: space-between;
+}

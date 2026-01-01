@@ -1,0 +1,387 @@
+/*CSS para o componente Events*/
+.div0-events {
+    display: flex;
+    justify-content: space-between;
+}
+
+.aside1-events {
+    margin-top: 2%;
+    width: 50%;
+    padding-left: 8%;
+    text-align: left;
+}
+
+.hidden-aside1{
+    display: none;
+}
+
+.aside1-events h1 {
+    color: #92FD8F;
+    font-family: Montserrat;
+    font-size: 48px;
+}
+
+.search-events {
+    margin: 3% 0;
+    width: 80%;
+    border-radius: 88px;
+}
+
+.input-text-events {
+    color: white;
+    padding-left: 5%;
+    margin-right: 0.2%;
+    background: rgba(239, 255, 238, 0.1);
+    border: none;
+    height: 60px;
+    border-top-left-radius: 88px;
+    border-bottom-left-radius: 88px;
+}
+
+.input-events {
+    color: white;
+    background: rgba(239, 255, 238, 0.1);
+    border: none;
+    height: 60px;
+    border-top-right-radius: 88px;
+    border-bottom-right-radius: 88px;
+    font-family: Abel;
+    font-size: 16px;
+}
+
+.input-events::placeholder {
+    color: white;
+}
+
+.input-events:focus {
+    color: white;
+    box-shadow: none !important;
+    background: rgba(239, 255, 238, 0.1);
+}
+
+.aside1-events h3 {
+    color: #FFF;
+    font-family: Montserrat;
+    font-size: 32px;
+}
+
+.aside2-events {
+    width: 50%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.expand-aside2 {
+    width: 100%;
+    padding-left: 10%;
+}
+
+.section1-aside2-events {
+    width: 10%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.section1-arrows {
+    font-size: 38px;
+    cursor: pointer;
+    margin-left: 25%;
+    color: rgba(204, 204, 204, 1);
+}
+
+.section2-aside2-events {
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    overflow: hidden;
+}
+
+.div1-events {
+    width: 1000px;
+    display: flex;
+    justify-content: space-between;
+    padding: 4%;
+    margin: 0 2% 3% 0;
+    border-radius: 48px;
+    background: rgba(239, 255, 238, 0.1);
+}
+
+.edit-div1-section {
+    padding: 1.5% 2.5%;
+}
+
+.div1-aside1 {
+    width: 456px;
+    text-align: justify;
+    color: #F5F6F8;
+    font-family: Abel;
+}
+
+.div1-aside1 section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.div1-aside1 section h1 {
+    color: #92FD8F;
+    font-size: 38px;
+}
+
+.div1-aside1 section p {
+    display: flex;
+    align-items: center;
+}
+
+.facircle-aside1 {
+    color: red;
+    font-size: 18px;
+    margin-right: 10%;
+}
+
+.div1-aside1-p1 {
+    color: #ECFFEC;
+    font-size: 20px;
+}
+
+.div1-aside1-p2 {
+    font-size: 16px;
+}
+
+.div1-aside1 button {
+    color: black;
+    margin-top: 5%;
+    border-radius: 50px;
+    background: #92FD8F;
+}
+
+.div1-aside2 {
+    width: 450px;
+    height: 292px;
+    flex-shrink: 0;
+    border-radius: 32px;
+}
+
+.div1-aside2 img {
+    width: 100%;
+    height: 100%;
+}
+
+.div2-events {
+    width: 1040px;
+    display: flex;
+    justify-content: space-between;
+    margin-right: 3%;
+}
+
+.div2-events-aside1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2.5%;
+    margin-left: 4%;
+    width: 532px;
+    height: 130px;
+    border-radius: 24px;
+    background: rgba(239, 255, 238, 0.1);
+}
+
+.div2-events-aside1 div {
+    width: 130px;
+    height: 90px;
+    text-align: left;
+    padding: 1.5% 4%;
+    border-radius: 16px;
+    background: rgba(239, 255, 238, 0.1);
+    color: #F4EFEF;
+    font-family: Abel;
+}
+
+.div2-events-aside2 {
+    padding: 2%;
+    margin-left: 2%;
+    width: 532px;
+    height: 130px;
+    text-align: left;
+    color: #F4EFEF;
+    font-family: Abel;
+    border-radius: 24px;
+    background: rgba(239, 255, 238, 0.1);
+}
+
+
+
+/*CSS do componente Directory */
+.div0-directory {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 0 18%;
+}
+
+.div0-directory div p {
+    color: #F7FF9F;
+    text-align: center;
+    font-family: Circular;
+    font-size: 28px;
+    font-weight: 900;
+    text-transform: uppercase;
+    transform: translateY(-170%);
+    cursor: pointer;
+}
+
+.div0-directory div svg {
+    cursor: pointer;
+}
+
+
+/*CSS do componente Calendar */
+.div0-calendar {
+    display: flex;
+    flex-direction: column;
+}
+
+.section1-calendar {
+    text-align: left;
+    padding-left: 12%;
+    margin-bottom: 5%;
+}
+
+.section1-calendar p {
+    color: var(--White, #FFF);
+    font-family: Circular;
+    font-size: 22px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.section1-calendar h1 {
+    color: #F7FF9F;
+    font-family: Circular;
+    font-size: 55px;
+    font-weight: 900;
+    margin: 2% 0;
+}
+
+.section1-calendar div {
+    margin-top: 3%;
+    width: 52%;
+    display: flex;
+    justify-content: space-between;
+    gap: 2%;
+}
+
+.section1-calendar div button {
+    width: 118px;
+    height: 40px;
+    border-radius: 100px;
+    background: rgba(239, 255, 238, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0.8%;
+}
+
+.section1-calendar div button.markWeek {
+    color: rgba(146, 253, 143, 1);
+    background: rgba(180, 248, 174, 0.1);
+}
+
+.section2-calendar {
+    display: flex;
+    justify-content: space-between;
+    gap: 1.8%;
+    padding: 0 0.8%;
+    height: 270px;
+    margin-top: -3.5%;
+}
+
+.section2-calendar div {
+    width: 350px;
+    height: 260px;
+    border-radius: 24px;
+    cursor: pointer;
+}
+
+.section2-calendar div img {
+    width: 100%;
+    height: 100%;
+    border-radius: 24px;
+    margin-top: -34%;
+}
+
+.section2-calendar div img.img2-week {
+    width: 117%;
+    height: 121%;
+    margin: -41.1% 0 0 -8.5%;
+}
+
+.section2-calendar div aside {
+    position: relative;
+    font-family: Circular;
+    text-align: left;
+    margin: 5% 0 0 5%;
+    color: white;
+}
+
+.section2-calendar div aside h2 {
+    font-size: 40px;
+    font-weight: 600;
+}
+
+.section2-calendar div aside p {
+    color: var(--grey-80, #CCC);
+    font-size: 16px;
+}
+
+@media only screen and (min-width: 1281px) and (max-width: 1440px) {
+    /*CSS do componente VirtualRoom*/
+    .div1-events {
+        width: 920px;
+    }
+
+    .div1-aside1 {
+        width: 400px;
+    }
+
+    /*CSS do componente Calendar*/
+    .section2-calendar div {
+        height: 230px;
+    }
+}
+
+
+@media only screen and (min-width: 1025px) and (max-width: 1280px) {
+    /*CSS do componente VirtualRoom*/
+    .search-events {
+        width: 90%;
+    }
+
+    .expand-aside2 {
+        padding-left: 4%;
+    }
+
+    .div1-events {
+        width: 910px;;
+    }
+
+    .div1-aside1 {
+        width: 380px;
+    }
+
+
+    /*CSS do componente Calendar*/
+    .section1-calendar div {
+        width: 60%;
+    }
+
+    .section2-calendar div {
+        height: 240px;
+    }
+
+    .section2-calendar div aside {
+        transform: translateY(20%);
+    }
+}

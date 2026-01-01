@@ -1,0 +1,385 @@
+/*CSS para o componente AboutUs*/
+.div-aboutus {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 0.5%;
+}
+
+.aside1-aboutus {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+}
+
+.div-aside1-aboutus {
+    margin-bottom: 0;
+    transform: translate(232%, 182%);
+    height: 100px;
+}
+
+.div2-aside-aboutus {
+    width: 90%;
+    padding: 23%;
+    text-align: left;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    background-color: #F4F6F4;
+}
+
+.div2-aside-aboutus h1 {
+    margin-top: 18%;
+    color: #121212;
+    font-family: Mulish;
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.aside2-aboutus {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.section1-aside2-aboutus {
+    padding: 14% 0 10% 0;
+}
+
+.section1-aside2-aboutus h1 {
+    color: #121212;
+    text-align: center;
+    font-family: Mulish;
+    font-style: normal;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    font-size: 30px;
+}
+
+.section1-aside2-aboutus p {
+    color: #404852;
+    text-align: center;
+    font-family: Mulish;
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 400;
+    letter-spacing: 0.3px;
+    margin-top: 10%;
+}
+
+.section2-aside2-aboutus {
+    width: 100%;
+    padding: 0% 7% 3% 7%;
+}
+
+.section2-aside2-aboutus div {
+    padding: 0px 3px;
+    transform: translateX(-0.5%);
+}
+
+
+/*CSS para o componente QuemSomos*/
+.div0-quemsomos {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1%;
+}
+
+.aside1-quemsomos {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+}
+
+.aside1-quemsomos img {
+    width: 85%;
+    height: auto;
+    margin-left: 6%;
+}
+
+.aside2-quemsomos {
+    width: 50%;
+}
+
+.aside2-quemsomos section {
+    width: 90%;
+    padding: 8% 5% 1% 5%;
+    text-align: left;
+    border-radius: 10px;
+    background-color: #F4F6F4;
+}
+
+.aside2-quemsomos section div h1 {
+    color: #4D7E3D;
+    font-family: Mulish;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    margin-bottom: 2%;
+}
+
+.aside2-quemsomos section div p {
+    color: #404852;
+    font-family: Mulish;
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 400;
+    text-align: justify;
+    width: 600px;
+    margin-bottom: 10%;
+}
+
+
+/*CSS para o componente Rodape*/
+.div-rodape {
+    background: #111;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.section1-rodape {
+    color: white;
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 4%;
+}
+
+.section1-rodape div {
+    text-align: left;
+    margin-bottom: 10%;
+}
+
+.section1-rodape div img {
+    width: 110px;
+    height: 30px;
+}
+
+.rodape-firstP {
+    width: 370px;
+    margin: 6.5% 0;
+}
+
+.button-apps {
+    width: 32%;
+    margin-right: 10%;
+    background-color: #FCFDFE;
+    color: #121212;
+    font-family: Montserrat;
+    font-size: 15px;
+}
+
+.app-icon {
+    font-size: 20px;
+    margin-right: 5%;
+}
+
+.section1-rodape div h1 {
+    color: #FFF;
+    font-family: Poppins;
+    font-size: 16px;
+}
+
+.section1-rodape div p {
+    color: #C4C4C4;
+    font-family: Poppins;
+    font-size: 16px;
+}
+
+.footer-social-media {
+    display: flex;
+    justify-content: space-between;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+.section2-rodape {
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid rgba(255, 255, 255, 0.30);
+    padding: 1.5% 0 1% 0;
+}
+
+.section2-rodape p {
+    color: #F3F3F3;
+    font-family: Poppins;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    letter-spacing: 0.08px;
+    display: flex;
+    align-items: center;
+}
+
+
+@media only screen and (min-width: 1550px) and (max-width: 1728px) {
+
+    .button-apps {
+        width: 40%;
+        font-size: 20px;
+    }
+
+    .section1-rodape div h1,.section1-rodape div p,.section2-rodape p {
+        font-size: 18px;
+    }
+
+    .footer-social-media {
+        font-size: 22px;
+    }
+}
+
+
+@media only screen and (min-width: 1025px) and (max-width: 1280px) {
+
+    /*CSS para o componente QuemSomos*/
+    .aside2-quemsomos section div p {
+        width: 500px;
+    }
+
+}
+
+
+@media only screen and (min-width: 768px) and (max-width: 1024px) {
+
+    /*CSS para o componente AboutUs*/
+    .div-aside1-aboutus {
+        transform: translate(80%, 80%);
+        height: 100px;
+    }
+
+    .div2-aside-aboutus {
+        margin-left: -8%;
+        padding: 15% 2% 15% 17%;
+    }
+
+    .div2-aside-aboutus h1 {
+        margin-top: 18%;
+        font-size: 30px;
+    }
+
+    .section1-aside2-aboutus {
+        width: 90%;
+        padding: 8% 0 2% 0;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    }
+
+    .section2-aside2-aboutus svg {
+        display: none;
+    }
+
+    .section2-aside2-aboutus div {
+        transform: translateX(-1%);
+    }
+
+    /*CSS para o componente QuemSomos*/
+    .div0-quemsomos {
+        margin-top: 7%;
+    }
+
+    .aside2-quemsomos section div h1 {
+        font-size: 16px;
+    }
+
+    .aside2-quemsomos section div p {
+        width: 350px;
+        font-size: 13px;
+    }
+
+
+    /*CSS para o componente Rodape*/
+    .section1-rodape {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2%;
+    }
+
+    .section1-rodape div h1,
+    .section1-rodape div p {
+        font-size: 14px;
+    }
+
+    .footer-social-media {
+        width: 50%;
+    }
+}
+
+
+@media only screen and (max-width: 767px) {
+
+    /*CSS para o componente AboutUs*/
+    .div-aboutus {
+        flex-direction: column;
+        margin-top: 2%;
+    }
+
+    .aside1-aboutus,
+    .aside2-aboutus,
+    .section2-aside2-aboutus {
+        width: 100%;
+    }
+
+    .div-aside1-aboutus,
+    .section2-aside2-aboutus svg {
+        display: none;
+    }
+
+    .div2-aside-aboutus {
+        width: 83%;
+        padding: 13%;
+        border-radius: 10px;
+        background-color: white;
+    }
+
+    .div2-aside-aboutus h1 {
+        margin: -1% 0 0 25%;
+        font-size: 23px;
+    }
+
+    .section1-aside2-aboutus {
+        width: 90%;
+        padding: 1% 0 2% 0;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    }
+
+    .section2-aside2-aboutus div {
+        transform: translateX(-1%);
+    }
+
+
+    /*CSS para o componente QuemSomos*/
+    .div0-quemsomos {
+        flex-direction: column;
+        margin-top: 16%;
+    }
+
+    .aside1-quemsomos,.aside2-quemsomos {
+        width: 100%;
+    }
+
+    .aside1-quemsomos img {
+        margin-left: 0%;
+    }
+
+    .aside2-quemsomos section {
+        margin: 2% 0 0 5%;
+        border-top-left-radius: 10px;
+    }
+
+    .aside2-quemsomos section div p {
+        width: 340px;
+    }
+
+
+    /*CSS para o componente Rodape*/
+    .section1-rodape {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .section2-rodape p {
+        font-size: 13px;
+    }
+}

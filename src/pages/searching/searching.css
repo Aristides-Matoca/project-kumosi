@@ -1,0 +1,156 @@
+.div0-searching {
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+}
+
+.div0-searching nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 12%;
+    width: 100%;
+    background-color: white;
+    z-index: 1000;
+    padding: 0 2% 0 2%;
+    transition: box-shadow 0.1s ease-in-out;
+}
+
+.div0-searching nav.scrolled {
+    box-shadow: 0px 2px 15px rgba(0, 0, 0, 0.1);
+}
+
+.div0-searching main {
+    display: flex;
+    margin-top: 8%;
+    text-align: left;
+    padding: 1% 0.5% 3% 3%;
+    background-color: white;
+    justify-content: space-between;
+}
+
+.aside1-searching {
+    width: 38%;
+}
+
+.section1-searching p {
+    font-size: 17px;
+    margin-top: -1.5%;
+}
+
+.section2-searching {
+    width: 95%;
+    display: flex;
+    align-items: center;
+    justify-items: center;
+    justify-content: space-between;
+}
+
+.section2-searching button {
+    height: 38px;
+    display: flex;
+    color: #6B6F7B;
+    border-radius: 8px;
+    align-items: center;
+    background-color: white;
+    border: 1px solid #6B6F7B;
+}
+
+.section2-searching button.selectButton {
+    color: black;
+    border: 1px solid black;
+}
+
+.section2-searching p {
+    margin-top: 3%;
+    font-size: 17px;
+}
+
+.div2-searching {
+    display: flex;
+    margin-top: 3%;
+    flex-direction: column;
+}
+
+.div2-searching section {
+    width: 98%;
+    padding: 3%;
+    height: 180px;
+    display: flex;
+    cursor: pointer;
+    margin-bottom: 5%;
+    border-radius: 20px;
+    justify-content: space-between;
+    border: 1px solid rgba(197, 196, 196, 0.4);
+}
+
+.div2-searching section:hover {
+    border: 1px solid rgba(77, 126, 61, 0.4);
+    box-shadow: 0px 2px 15px rgba(0, 0, 0, 0.2);
+    transition: all 1.5s;
+}
+
+.aside1-div2-searching {
+    width: 160px;
+    height: 146px;
+    border-radius: 10px;
+}
+
+.aside1-div2-searching img {
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+
+.aside2-div2-searching {
+    gap: 19%;
+    width: 65%;
+    display: flex;
+    flex-direction: column;
+}
+
+.aside2-div2-searching div {
+    display: flex;
+    justify-content: space-between;
+}
+
+.aside2-div2-searching div p h5 {
+    margin-bottom: -0.4%;
+}
+
+.aside2-div2-searching div figure {
+    width: 40px;
+    height: 40px;
+    color: red;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    border-radius: 1000px;
+    justify-content: center;
+    background: rgba(244, 247, 255, 1);
+}
+
+.see-avalia {
+    font-size: 18px;
+}
+
+.see-avalia:hover {
+    text-decoration: underline;
+}
+
+.div2-searching h4 {
+    margin-top: 5%;
+    color: #E0E2E6;
+}
+
+.aside2-searching {
+    width: 62%;
+    height: 610px;
+    margin-left: 1%;
+    border-radius: 8px;
+}

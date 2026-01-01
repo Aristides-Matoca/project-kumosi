@@ -1,0 +1,166 @@
+/*CSS para o componente Login*/
+.div0-login {
+    margin-top: 2%;
+}
+
+.section-login-incorrect {
+    border: 1px solid red;
+    border-radius: 5px;
+    color: red;
+    font-size: 14px;
+    padding-top: 1.5%;
+    height: 35px;
+}
+
+.section-login-correct {
+    display: none;
+}
+
+.label-login {
+    margin-bottom: 1%;
+    width: 100%;
+    text-align: left;
+}
+
+.input1-login:focus {
+    box-shadow: none !important;
+    border: 1px solid rgba(189, 189, 189, 0.5);
+}
+
+.div-input-label {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1%;
+}
+
+.input2-login {
+    border-right: none;
+}
+
+.input2-login:focus {
+    box-shadow: none !important;
+    border: 1px solid rgba(189, 189, 189, 0.5);
+    border-right: none;
+}
+
+.input-group-text-login {
+    background-color: white;
+    border-left: none;
+}
+
+.input-group-text-login,.input-register-invalido:hover {
+    cursor: pointer;
+}
+
+.button-login {
+    width: 100%;
+    background: #4D7E3D;
+    margin: 3.5% 0 1.5% 0;
+}
+
+.progress-login {
+    margin-left: 20%;
+}
+
+.create-login-a {
+    color: #4D7E3D;
+}
+
+.create-login-a:hover {
+    cursor: pointer;
+    color: black;
+}
+
+.div-line-login {
+    display: flex;
+    justify-content: space-between;
+    margin: 5% 0;
+}
+
+.div-line-login hr {
+    width: 45%;
+}
+
+.google-login {
+    width: 100%;
+    background: white;
+    border: 1px solid rgba(189, 189, 189, 0.5);
+    color: black;
+}
+
+.google-login:hover {
+    border: 1px solid #4D7E3D;
+}
+
+
+/*CSS para o componente SignUp*/
+.div0-register {
+    margin-top: 2%;
+    height: 410px;
+    flex-grow: 1;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding-bottom: 2%;
+}
+
+.div0-register::-webkit-scrollbar {
+    width: 10px;
+}
+
+.div0-register::-webkit-scrollbar-track {
+    background-color: transparent;
+}
+
+.div0-register::-webkit-scrollbar-thumb {
+    background-color: transparent;
+    border: none;
+    border-radius: 5px;
+}
+
+.div0-register::-webkit-scrollbar-thumb:hover {
+    background-color: transparent;
+}
+
+.div0-register::-webkit-scrollbar-thumb:vertical {
+    background-color: rgba(0, 0, 0, 0.15);
+}
+
+.div0-register::-webkit-scrollbar-thumb:vertical:hover {
+    background-color: rgba(0, 0, 0, 0.25);
+}
+
+.feedback-register {
+    color: red;
+    margin-bottom: -5%;
+    width: 100%;
+    text-align: left;
+    font-size: 11px;
+}
+
+.feedback-register3 {
+    color: red;
+    margin-bottom: -5%;
+    margin-left: -15%;
+    width: 100%;
+    text-align: left;
+    font-size: 11px;
+}
+
+.feedback-register2 {
+    color: red;
+    margin-left: -60%;
+    font-size: 11px;
+}
+
+.input-register-invalido {
+    background-color: white;
+    border: 1px solid red;
+    border-left: none;
+}
+
+/*@media only screen and (max-width: 767px) {
+    .div0-register {
+        padding-bottom: 1%;
+        height: 470px;
+    }
+}*/

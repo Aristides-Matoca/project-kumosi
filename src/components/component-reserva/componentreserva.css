@@ -1,0 +1,133 @@
+/*CSS para o compoenente CalendarComponente*/
+
+.calendar-container {
+    width: 100%; /* O calendário ocupará 100% da largura da div pai */
+    display: block;
+}
+  
+/* Aumentar a largura do calendário */
+.react-datepicker {
+    margin-top: 0.5%;
+    width: 590px;
+    height: 465px;
+}
+
+/* Aumentar a largura do mês no calendário */
+.calendar-container .react-datepicker__month {
+    width: 98%;
+}
+
+/* Aumentar a largura do container dos dias no calendário */
+.calendar-container .react-datepicker__week {
+    width: 100%;
+}
+
+.calendar-container .react-datepicker__day-name {
+    width: 13%; /* Defina a largura desejada para os nomes dos dias */
+}  
+
+/* Aumentar a largura dos dias individuais no calendário */
+.calendar-container .react-datepicker__day {
+    width: 6em;
+    height: 4em;
+    line-height: 2em;
+    text-align: center;
+} 
+
+.calendar-btn {
+    transform: translate(-101%, -40%);
+    border: none;
+    color: black;
+    background-color: white;
+}
+
+.calendar-btn:hover {
+    color: red;
+}
+
+
+
+/*CSS para o componente Avaliacoes*/
+
+.div-form-avalia {
+    width: 44%;
+    margin: 0.7% 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.div-form-avalia textarea {
+    color: black;
+    border: 1px solid grey;
+    background-color: white;
+}
+
+.div-form-avalia textarea.invalidComent {
+    border: 1.5px solid red;
+}
+
+.div-form-avalia button {
+    width: 20%;
+    color: white;
+    font-weight: 600;
+    border-radius: 0 0 6px 6px;
+    border: 1px solid grey;
+    background-color: #4D7E3D;
+}
+
+.aside1-avaliacoes {
+    flex-grow: 1;
+    display: grid;
+    margin-bottom: 1%;
+    overflow-y: hidden;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2%;
+}
+
+.aside1-avaliacoes div {
+    width: 90%;
+}
+
+.aside1-avaliacoes div section {
+    display: flex;
+    justify-content: space-between;
+}
+
+.aside-image-avaliation {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+}
+
+.aside-image-avaliation img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+}
+
+.aside-user-avaliation {
+    width: 88%;
+    padding-top: 1%;
+}
+
+.aside-user-avaliation p {
+    font-size: 14px;
+    margin-top: -0.7%;
+}
+
+.read-more-less {
+    width: 12%;
+    cursor: pointer;
+    margin-top: -2%;
+    text-decoration: underline;
+}
+
+.btn-carregar-mais {
+    height: 35px;
+    display: flex;
+    color: black;
+    border-radius: 6px;
+    align-items: center;
+    background-color: white;
+    border: 1px solid rgb(0, 0, 0, 0.6);
+}

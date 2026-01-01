@@ -1,0 +1,218 @@
+/*CSS para o componente Carrossel*/
+.div-img {
+    width: 100%;
+    padding-top: 45%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: center;
+}
+
+.div-img h1 {
+    position: absolute;
+    margin: 0;
+    width: 55%;
+    transform: translateY(-450%);
+    padding-left: 8%;
+    z-index: 2;
+    text-align: left;
+}
+
+.div-img img {
+    border-radius: 13px;
+    flex-shrink: 0;
+    width: 65%;
+    height: 88%;
+    position: absolute;
+    top: 4%;
+    right: 2%;
+}
+
+.carousel-controller {
+    transform: translateY(60%);
+}
+
+
+/*CSS para o componente Carousel*/
+.slide {
+    height: 245px;
+}
+
+.box-carousel {
+    box-sizing: content-box;
+    margin: 10px;
+    min-height: 225px;
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+}
+
+/* Estilo para a imagem centralizada */
+.carousel-image.centered {
+    opacity: 1;
+    transition: all 0.5s ease;
+    width: 100%;
+    height: 125px;
+    flex-shrink: 0;
+    border-radius: 50px;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+/* Estilo para imagens laterais opacas */
+.carousel-image.faded {
+    margin: 5% 0 0 6%;
+    opacity: 0.3;
+    transition: all 0.5s ease;
+    width: 87%;
+    height: 115px;
+    flex-shrink: 0;
+    border-radius: 50px;
+    border: 1px solid rgba(0, 0, 0, 0.3);
+}
+
+.carousel-image.faded:hover {
+    cursor: pointer;
+}
+
+.box-carousel div {
+    margin-top: 8%;
+}
+
+.carousel-text.centeredText h5 {
+    color: #333;
+    font-family: Mulish;
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: 0.444px;
+}
+
+.carousel-text.centeredText p {
+    color: #404852;
+    font-family: Mulish;
+    font-size: 16px;
+    font-weight: 300;
+    letter-spacing: 0.438px;
+}
+
+.carousel-text.fadedTex {
+    opacity: 0;
+}
+
+@media only screen and (min-width: 1550px) and (max-width: 1728px) {
+    /*CSS para o componente Carousel*/
+    .div-img h1 {
+        transform: translateY(-500%);
+    }
+    
+    .div-img img {
+        width: 74%;
+        height: 96%;
+    }
+
+    .carousel-controller {
+        transform: translateY(90%);
+    }
+
+
+    /*CSS para o componente Carousel1*/
+    .carousel-image.centered {
+        height: 140px;
+    }
+    
+    /* Estilo para imagens laterais opacas */
+    .carousel-image.faded {
+        height: 130px;
+    }
+}
+
+@media only screen and (min-width: 1281px) and (max-width: 1440px) {
+    .div-img img {
+        width: 70%;
+        height: 95%;
+    }
+
+    .carousel-controller {
+        transform: translateY(80%);
+    }
+}
+
+
+@media only screen and (min-width: 1025px) and (max-width: 1280px) {
+    .div-img h1 {
+        transform: translateY(-450%);
+        padding-left: 6%;
+        font-size: 45px;
+        width: 60%;
+    }
+
+    .div-img img {
+        width: 69%;
+        height: 96%;
+    }
+}
+
+
+@media only screen and (min-width: 768px) and (max-width: 1024px) {
+
+    /*CSS para o componente Carrossel*/
+    .div-img h1 {
+        width: 65%;
+        transform: translateY(-350%);
+    }
+
+    .div-img img {
+        margin-top: 7%;
+        height: 80%;
+    }
+
+    /*CSS para o componente Carousel1*/
+    .carousel-image.centered {
+        width: 95%;
+        height: 105px;
+    }
+
+    .carousel-image.faded {
+        width: 80%;
+        height: 90px;
+    }
+
+    .carousel-text.centeredText h5 {
+        font-size: 16px;
+    }
+
+    .carousel-text.centeredText p {
+        font-size: 13px;
+    }
+}
+
+
+@media only screen and (max-width: 767px) {
+
+    /*CSS para o componente Carrossel*/
+    .div-img {
+        padding-bottom: 20%;
+    }
+
+    .div-img h1 {
+        display: none;
+    }
+
+    .div-img img {
+        width: 96%;
+        height: 77%;
+        margin-top: 14%;
+        transform: translateY(-3%);
+    }
+
+    /*CSS para o componente Carousel*/
+    .carousel-image.centered {
+        width: 80%;
+        height: 160px;
+        margin-left: 10%;
+    }
+
+    .box-carousel div {
+        margin-top: 2%;
+    }
+}

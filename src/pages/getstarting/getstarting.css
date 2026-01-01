@@ -1,0 +1,115 @@
+/*.getstarting {
+  width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    justify-content: center;
+    align-items: center;
+    background-color: #4D7E3D;
+}*/
+
+.background-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.titulo-starting {
+    position: absolute;
+    margin: -21% 0 10% 15%;
+    text-align: justify;
+    font-family: Montserrat;
+    color: white;
+    z-index: 2;
+}
+
+.titulo-starting h1 {
+    font-size: 70px;
+}
+
+.getstarting aside {
+    position: absolute;
+    width: 27%;
+    height: 500px;
+    padding: 1%;
+    margin: -12% 0% 0 6%;
+    border-radius: 5px;
+    background: white;
+    z-index: 2;
+
+    /*
+  width: 25%;
+    height: 500px;
+    padding: 2%;
+    margin-left: 58%;
+    border-radius: 5px;
+    background-color: white;
+    z-index: 2;
+  */
+}
+
+.dasactive {
+    color: #4D7E3D;
+}
+
+.dasactive:hover {
+    cursor: pointer;
+    color: #4D7E3D;
+}
+
+
+@media only screen and (min-width: 1550px) and (max-width: 1728px) {
+    .getstarting aside {
+        height: 512px;
+    }
+}
+
+
+@media only screen and (min-width: 1025px) and (max-width: 1280px) {
+    .titulo-starting {
+        margin: -23% 0 10% 17%;
+    }
+
+    .getstarting aside {
+        width: 34%;
+        margin-left: 2%;
+        /*width: 30%;*/
+    }
+}
+
+
+@media only screen and (min-width: 768px) and (max-width: 1024px) {
+    .titulo-starting {
+        margin: -45% 0 0% 5%;
+    }
+
+    .getstarting aside {
+        margin: -27% 0% 0 -15%;
+        padding: 2%;
+        width: 48%;
+    }
+}
+
+
+@media only screen and (max-width: 767px) {
+    .titulo-starting {
+        margin: -75% 0 0 -34%;
+        padding-left: 0;
+    }
+
+    .getstarting aside {
+        width: 100%;
+        height: 74.2%;
+        margin: -41.2% 0% 0 -50%;
+        padding: 5%;
+        border-top-right-radius: 15px;
+        border-top-left-radius: 15px;
+        border-bottom-right-radius: 0;
+        border-bottom-left-radius: 0;
+    }
+}

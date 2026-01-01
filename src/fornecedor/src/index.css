@@ -1,0 +1,50 @@
+@import url("https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600;700&display=swap");
+
+html,
+body,
+#root,
+.app
+/*.content */{
+  /*height: 100%;*/
+  width: 100%;
+  font-family: "Source Sans Pro", sans-serif;
+  
+}
+
+.app {
+  display: flex;
+  margin: 0 auto;
+  height: 100vh; /* Set the height of the flex container to 100% of the viewport height */
+}
+
+.sidebar {
+  /* Adjust styles for your sidebar if needed */
+  height: 100%;
+  width: 100%;
+}
+
+.content {
+  flex: 1; /* Allow the main content to grow and take remaining space */
+  overflow-y: scroll; /* Add vertical scroll if needed */
+  width: 100vw;
+}
+
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: #e0e0e0;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: #888;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
